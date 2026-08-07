@@ -10,6 +10,7 @@ Published in IEEE CONIT 2023 on ML-based XSS vulnerability detection. Currently 
 
 ### What I'm working on
 
+- **[Wove](https://github.com/Lokesh1566/wove)** · AI stylist that builds outfits from the clothes you already own. Zero shot CLIP tagging, in browser color analysis, occasion aware outfit scoring. Static frontend plus an optional FastAPI service.
 - **[NYC Taxi Data Pipeline](https://github.com/Lokesh1566/nyc-taxi-pipeline)** — End-to-end streaming pipeline with PySpark, Airflow, Great Expectations, Snowflake, and Streamlit. Medallion architecture, 3M+ rows processed.
 - **[RAG Document Q&A System](https://github.com/Lokesh1566/doc-qa-rag)** — Ask questions about your documents, get answers with source citations. FAISS vector search, multiple LLM backends (OpenAI, HuggingFace, extractive fallback).
 - **[Customer Churn Predictor](https://github.com/Lokesh1566/churn-predictor)** — ML classifier with FastAPI service and Streamlit dashboard. Docker-deployed.
@@ -57,4 +58,4 @@ Built a full-stack ATS platform managing 500+ applicants (Django + PostgreSQL). 
 
 ---
 
-Open to full-time roles and internships starting May 2026. Feel free to reach out.
+Open to full-time roles and internships. Feel free to reach out.
