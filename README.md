@@ -1,8 +1,8 @@
 ## Hi, I'm Lokesh 👋
 
-MS Data Science student at Indiana University Bloomington (graduating May 2026). I build ML systems, data pipelines, and backend services. Most of my recent work is around NLP, RAG systems, and putting models into production rather than letting them rot in notebooks.
+MS Data Science from Indiana University Bloomington, graduated May 2026. I build ML systems, data pipelines, and backend services. Most of my recent work is around NLP, retrieval systems, and getting models into production instead of leaving them in notebooks.
 
-Published in IEEE CONIT 2023 on ML-based XSS vulnerability detection. Currently looking for full-time Data Scientist, ML Engineer, and SDE roles starting May 2026.
+Published in IEEE CONIT 2023 on ML based XSS vulnerability detection. Currently looking for full time Data Scientist, ML Engineer, and software engineering roles. Available immediately, open to relocation.
 
 [Portfolio](https://lokesh1566.github.io/lokeshreddyelluri.github.io/) · [LinkedIn](https://www.linkedin.com/in/lokesh-reddy-elluri-a77a7b201) · [Email](mailto:redfylokesh@gmail.com)
 
@@ -11,51 +11,58 @@ Published in IEEE CONIT 2023 on ML-based XSS vulnerability detection. Currently 
 ### What I'm working on
 
 - **[Wove](https://github.com/Lokesh1566/wove)** · AI stylist that builds outfits from the clothes you already own. Zero shot CLIP tagging, in browser color analysis, occasion aware outfit scoring. Static frontend plus an optional FastAPI service.
-- **[NYC Taxi Data Pipeline](https://github.com/Lokesh1566/nyc-taxi-pipeline)** — End-to-end streaming pipeline with PySpark, Airflow, Great Expectations, Snowflake, and Streamlit. Medallion architecture, 3M+ rows processed.
-- **[RAG Document Q&A System](https://github.com/Lokesh1566/doc-qa-rag)** — Ask questions about your documents, get answers with source citations. FAISS vector search, multiple LLM backends (OpenAI, HuggingFace, extractive fallback).
-- **[Customer Churn Predictor](https://github.com/Lokesh1566/churn-predictor)** — ML classifier with FastAPI service and Streamlit dashboard. Docker-deployed.
-- **[Secure Financial Transactions](https://github.com/Lokesh1566/Secure-Financial-Transaction-System)** — Hybrid encryption (AES-256-GCM + RSA-2048) with digital signatures. Validated across 10,000+ transactions.
-- **[XSS Vulnerability Detector](https://github.com/Lokesh1566/Real-time-XSS-Vulnerability-Detection)** — ML-based real-time detection. Published in IEEE CONIT 2023.
+- **[NYC Taxi Data Pipeline](https://github.com/Lokesh1566/nyc-taxi-pipeline)** · End to end pipeline over 3.3M trip records. PySpark structured streaming, medallion architecture, Airflow orchestration, Great Expectations validation, Snowflake warehouse, Streamlit dashboard.
+- **[RAG Document Q&A System](https://github.com/Lokesh1566/doc-qa-rag)** · Ask questions about your documents and get answers with citations. Semantic chunking, BGE embeddings, FAISS HNSW index, cross encoder reranking, and an evaluation harness for retrieval quality.
+- **[Secure Financial Transactions](https://github.com/Lokesh1566/Secure-Financial-Transaction-System)** · Hybrid encryption using AES-256-GCM for data and RSA-2048 for key exchange, with digital signatures for tamper detection. Validated across 10,000 transactions.
+- **[XSS Vulnerability Detector](https://github.com/Lokesh1566/Real-time-XSS-Vulnerability-Detection)** · Feature based ML classifier for real time cross site scripting detection. Published in IEEE CONIT 2023.
+- **[Customer Churn Predictor](https://github.com/Lokesh1566/churn-predictor)** · Gradient boosted classifier with SHAP attributions, served through FastAPI with a Streamlit dashboard. Dockerized.
 
 ---
 
 ### Tech I use
 
-**Languages**  
-<img src="https://skillicons.dev/icons?i=python,java,javascript,r,c&theme=dark" />
+**Languages**
+Python, SQL, JavaScript
 
-**ML & Data**  
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" /> Pandas, NumPy, FAISS, Hugging Face, LangChain
+**Machine Learning**
+PyTorch, scikit-learn, XGBoost, Hugging Face Transformers, SHAP, cross validation, hyperparameter tuning
 
-**Backend & Data Infrastructure**  
-<img src="https://skillicons.dev/icons?i=django,fastapi,postgresql,mongodb&theme=dark" /> Spark, Airflow, Snowflake, Kafka
+**NLP and LLMs**
+BERT and DistilBERT fine tuning, RAG, LangChain, FAISS, sentence embeddings, reranking, prompt engineering
 
-**Cloud & DevOps**  
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,git&theme=dark" />
+**Backend**
+FastAPI, Django, REST APIs, PostgreSQL, query optimization, pytest, Streamlit
 
-**Dashboards**  
-Tableau, Power BI, Streamlit, Plotly
+**Data and Infrastructure**
+Pandas, NumPy, PySpark, Airflow, Snowflake, Great Expectations, ETL, Docker, Git, Linux, CI/CD, AWS
+
+**Working knowledge**
+Java, MLflow, Kafka
 
 ---
 
 ### Experience
 
-**Data Scientist Intern** · Vidal Health, Bengaluru · Feb 2024 – Apr 2024  
-Built an NLP chatbot that reduced support tickets by 15% across 5,000+ monthly interactions. Trained classification models that cut average handling time by 30%. Engineered automated email pipelines that improved workflow efficiency by 20%.
+**Data Scientist Intern** · Vidal Health, Bengaluru · Feb 2024 to Apr 2024
 
-**Software Engineer Intern** · Team Lease, Bengaluru · May 2023 – Jun 2023  
-Built a full-stack ATS platform managing 500+ applicants (Django + PostgreSQL). Implemented REST APIs that reduced manual processing by 25%. Deployed analytics dashboards that cut time-to-hire by 10%.
+Built and shipped an intent classifier for member support queries, around 5,000 a month. Started with TF-IDF and logistic regression, then moved to a fine tuned DistilBERT once the baseline stopped improving on multi intent messages. Ran at sub 200ms p95 and deflected 15% of L1 tickets. Caught two low volume intents sitting under 0.40 F1 that overall accuracy was hiding, switched model selection to macro F1, and took it from 0.71 to 0.86.
+
+**Software Engineer Intern** · Team Lease, Bengaluru · May 2023 to Jun 2023
+
+Built an ATS integrated recruitment platform in Django, PostgreSQL, and JavaScript for 500+ concurrent applicants. Recruiter search was slow under load, so I read the query plan, found a sequential scan behind a non sargable filter, and cut p99 read latency 35% with a composite index and a rewritten predicate. Also shipped REST services and analytics dashboards on materialized views, which brought time to hire down 10%.
 
 ---
 
 ### Education
 
-**Indiana University Bloomington** — MS Data Science · Aug 2024 to May 2026 · GPA 3.74/4.0  
-*Applied ML, Advanced Databases, Data Mining, Big Data Management, Algorithms*
+**Indiana University Bloomington** · MS Data Science · Aug 2024 to May 2026 · GPA 3.77/4.0
 
-**Vellore Institute of Technology** — B.Tech Computer Science (Bioinformatics) · Sep 2020 to May 2024 · GPA 8.14/10  
-*DSA, OOP, Artificial Intelligence, Machine Learning, Statistics*
+Applied Machine Learning, Data Mining, Big Data Management, Advanced Databases, Applied Algorithms, Statistics
+
+**Vellore Institute of Technology** · BTech Computer Science, Bioinformatics · Sep 2020 to May 2024 · GPA 8.14/10
+
+Data Structures and Algorithms, Object Oriented Programming, Database Management Systems, Software Engineering, Statistical Analysis
 
 ---
 
-Open to full-time roles and internships. Feel free to reach out.
+Open to full time roles. Feel free to reach out.
