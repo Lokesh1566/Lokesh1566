@@ -10,6 +10,7 @@ Published in IEEE CONIT 2023 on ML based XSS vulnerability detection. Currently 
 
 ### What I'm working on
 
+- **[Sableau](https://github.com/Lokesh1566/sableau/tree/main-2)** · Browser automation that compiles LLM discovery runs into deterministic, zero LLM replay artifacts. Cross tenant reuse through control alias overlays, plus a capability API with a dashboard and chat endpoint.
 - **[Wove](https://github.com/Lokesh1566/wove)** · AI stylist that builds outfits from the clothes you already own. Zero shot CLIP tagging, in browser color analysis, occasion aware outfit scoring. Static frontend plus an optional FastAPI service.
 - **[NYC Taxi Data Pipeline](https://github.com/Lokesh1566/nyc-taxi-pipeline)** · End to end pipeline over 3.3M trip records. PySpark structured streaming, medallion architecture, Airflow orchestration, Great Expectations validation, Snowflake warehouse, Streamlit dashboard.
 - **[RAG Document Q&A System](https://github.com/Lokesh1566/doc-qa-rag)** · Ask questions about your documents and get answers with citations. Semantic chunking, BGE embeddings, FAISS HNSW index, cross encoder reranking, and an evaluation harness for retrieval quality.
