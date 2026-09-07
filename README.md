@@ -1,8 +1,8 @@
 ## Hi, I'm Lokesh 👋
 
-MS Data Science from Indiana University Bloomington, graduated May 2026. I build ML systems, data pipelines, and backend services. Most of my recent work is around NLP, retrieval systems, and getting models into production instead of leaving them in notebooks.
+Software Engineer at interface.ai in San Francisco, building agentic AI for banks and credit unions. MS Data Science from Indiana University Bloomington, graduated May 2026. I build ML systems, data pipelines, and backend services. Most of my recent work is around NLP, retrieval systems, and getting models into production instead of leaving them in notebooks.
 
-Published in IEEE CONIT 2023 on ML based XSS vulnerability detection. Currently looking for full time Data Scientist, ML Engineer, and software engineering roles. Available immediately, open to relocation.
+Published in IEEE CONIT 2023 on ML based XSS vulnerability detection.
 
 [Portfolio](https://lokesh1566.github.io/lokeshreddyelluri.github.io/) · [LinkedIn](https://www.linkedin.com/in/lokesh-reddy-elluri-a77a7b201) · [Email](mailto:redfylokesh@gmail.com)
 
@@ -44,6 +44,10 @@ Java, MLflow, Kafka
 
 ### Experience
 
+**Software Engineer** · interface.ai, San Francisco · Sep 2026 to present
+
+Working on the agentic AI platform behind conversational banking for credit unions and community banks, where transactions are real and hallucination is not an option.
+
 **Data Scientist Intern** · Vidal Health, Bengaluru · Feb 2024 to Apr 2024
 
 Built and shipped an intent classifier for member support queries, around 5,000 a month. Started with TF-IDF and logistic regression, then moved to a fine tuned DistilBERT once the baseline stopped improving on multi intent messages. Ran at sub 200ms p95 and deflected 15% of L1 tickets. Caught two low volume intents sitting under 0.40 F1 that overall accuracy was hiding, switched model selection to macro F1, and took it from 0.71 to 0.86.
@@ -66,4 +70,4 @@ Data Structures and Algorithms, Object Oriented Programming, Database Management
 
 ---
 
-Open to full time roles. Feel free to reach out.
+Always happy to talk about ML systems, retrieval, and getting models into production. Feel free to reach out.
