@@ -32,7 +32,7 @@ Twilio, SIP, Deepgram, ElevenLabs, Cartesia, Speechmatics, speech-to-text, text-
 PyTorch, scikit-learn, XGBoost, Hugging Face Transformers, SHAP, cross validation, hyperparameter tuning
 
 **NLP and LLMs**
-BERT and DistilBERT fine tuning, RAG, LangChain, FAISS, sentence embeddings, reranking, prompt engineering
+BERT and DistilBERT fine tuning, RAG, LangChain, FAISS, sentence embeddings, reranking, prompt engineering, MCP
 
 **Backend**
 Node.js, Fastify, WebSockets, FastAPI, Django, REST APIs, PostgreSQL, Redis, Temporal, query optimization, Vitest, pytest, Streamlit
@@ -53,7 +53,7 @@ Working on the voice and chat AI platform behind conversational banking for cred
 
 - Led Spanish support for voice calls, including language detection, routing, and on-request switching
 - Shipped voice input for an employee AI assistant in English and Spanish
-- Built most of a QA platform for test calls, call replay, and automatic scoring, now in pilot with 50+ clients
+- Built most of a QA platform for test calls, call replay, and automatic scoring, now in pilot with 50+ clients and usable by AI agents through MCP
 - Built evidence checks so AI coding agents can only pass a ticket with proof from a real build and test session
 
 **Data Scientist Intern** · Vidal Health, Bengaluru · Feb 2024 to Apr 2024
