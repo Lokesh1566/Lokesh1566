@@ -53,7 +53,7 @@ Working on the voice and chat AI platform behind conversational banking for cred
 
 - Led Spanish support for voice calls, including language detection, routing, and on-request switching
 - Shipped voice input for an employee AI assistant in English and Spanish
-- Built most of an internal QA platform for test calls, call replay, and automatic scoring
+- Built most of a QA platform for test calls, call replay, and automatic scoring, now in pilot with 50+ clients
 - Built evidence checks so AI coding agents can only pass a ticket with proof from a real build and test session
 
 **Data Scientist Intern** · Vidal Health, Bengaluru · Feb 2024 to Apr 2024
