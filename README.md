@@ -1,6 +1,6 @@
 ## Hi, I'm Lokesh 👋
 
-Software Engineer at interface.ai in San Francisco, building agentic AI for banks and credit unions. MS Data Science from Indiana University Bloomington, graduated May 2026. I build ML systems, data pipelines, and backend services. Most of my recent work is around NLP, retrieval systems, and getting models into production instead of leaving them in notebooks.
+Software Engineer at interface.ai in the San Francisco Bay Area, building voice and chat AI for credit unions. MS Data Science from Indiana University Bloomington, graduated May 2026. I build ML systems, data pipelines, and backend services. Most of my recent work is around voice AI, retrieval systems, and getting models into production instead of leaving them in notebooks.
 
 Published in IEEE CONIT 2023 on ML based XSS vulnerability detection.
 
@@ -23,7 +23,10 @@ Published in IEEE CONIT 2023 on ML based XSS vulnerability detection.
 ### Tech I use
 
 **Languages**
-Python, SQL, JavaScript
+TypeScript, Python, SQL, JavaScript
+
+**Voice AI**
+Twilio, SIP, Deepgram, ElevenLabs, Cartesia, Speechmatics, speech-to-text, text-to-speech
 
 **Machine Learning**
 PyTorch, scikit-learn, XGBoost, Hugging Face Transformers, SHAP, cross validation, hyperparameter tuning
@@ -32,10 +35,10 @@ PyTorch, scikit-learn, XGBoost, Hugging Face Transformers, SHAP, cross validatio
 BERT and DistilBERT fine tuning, RAG, LangChain, FAISS, sentence embeddings, reranking, prompt engineering
 
 **Backend**
-FastAPI, Django, REST APIs, PostgreSQL, query optimization, pytest, Streamlit
+Node.js, Fastify, WebSockets, FastAPI, Django, REST APIs, PostgreSQL, Redis, Temporal, query optimization, Vitest, pytest, Streamlit
 
 **Data and Infrastructure**
-Pandas, NumPy, PySpark, Airflow, Snowflake, Great Expectations, ETL, Docker, Git, Linux, CI/CD, AWS
+Pandas, NumPy, PySpark, Airflow, Snowflake, Great Expectations, ETL, Docker, Kubernetes, Helm, Git, Linux, CI/CD, AWS
 
 **Working knowledge**
 Java, MLflow, Kafka
@@ -44,9 +47,14 @@ Java, MLflow, Kafka
 
 ### Experience
 
-**Software Engineer** · interface.ai, San Francisco · Sep 2026 to present
+**Software Engineer I** · interface.ai, San Francisco Bay Area · Sep 2026 to present
 
-Working on the agentic AI platform behind conversational banking for credit unions and community banks, where transactions are real and hallucination is not an option.
+Working on the voice and chat AI platform behind conversational banking for credit unions, across backend services, client launches, and production support. Took ownership of the voice platform in November 2026.
+
+- Led Spanish support for voice calls, including language detection, routing, and on-request switching
+- Shipped voice input for an employee AI assistant in English and Spanish
+- Built most of an internal QA platform for test calls, call replay, and automatic scoring
+- Built evidence checks so AI coding agents can only pass a ticket with proof from a real build and test session
 
 **Data Scientist Intern** · Vidal Health, Bengaluru · Feb 2024 to Apr 2024
 
